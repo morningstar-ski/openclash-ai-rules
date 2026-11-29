@@ -36,7 +36,20 @@ payload:
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,claudemcpcontent.com
   - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,ant.dev
+  - DOMAIN-SUFFIX,anthropic.team
+  - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,chatbotclaude.com
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
   - DOMAIN-SUFFIX,statsig.anthropic.com
   - DOMAIN-SUFFIX,modelcontextprotocol.io
   - DOMAIN,servicedesk.anthropic.com
@@ -44,6 +57,13 @@ payload:
   - DOMAIN,o1158394.ingest.sentry.io
   - DOMAIN,o1158394.ingest.us.sentry.io
   - DOMAIN,cdn.usefathom.com
+  - DOMAIN,fcmtoken.googleapis.com
+  - DOMAIN,anthropic-com.ghost.io
+  - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - IP-CIDR,34.8.0.0/16,no-resolve
+  - IP-CIDR,160.79.104.0/21,no-resolve
+  - IP-CIDR,153.61.208.0/20,no-resolve
+  - IP-CIDR,153.61.224.0/22,no-resolve
 
   # --- xAI / Grok ---
   - DOMAIN-SUFFIX,x.ai
@@ -86,6 +106,8 @@ payload:
   - DOMAIN-SUFFIX,arkoselabs.com
   - DOMAIN-SUFFIX,funcaptcha.com
   - DOMAIN-SUFFIX,withpersona.com
+  - DOMAIN-SUFFIX,yoti.com
+  - DOMAIN-SUFFIX,hcaptcha.com
   - DOMAIN-SUFFIX,beyondidentity.com
   - DOMAIN-SUFFIX,fpjs.io
   - DOMAIN-SUFFIX,fingerprint.com
@@ -142,6 +164,8 @@ payload:
   - DOMAIN-SUFFIX,braze.com
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,intercomassets.com
+  - DOMAIN-SUFFIX,intercom-messenger.com
   - DOMAIN-SUFFIX,fullstory.com
   - DOMAIN-SUFFIX,logrocket.com
   - DOMAIN-SUFFIX,logrocket.io
