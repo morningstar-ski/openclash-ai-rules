@@ -1,7 +1,8 @@
 # ==========================================
 # OpenClash Google AI / Gemini / DeepMind / Antigravity Rule Set
 # Maintained for morningstar-ski/openclash-ai-rules
-# Routed via google_ai -> 🔎 Google (🏠 纯净住宅IP)
+# Compatibility rules only: use the standard Google group, not a dedicated US/residential route.
+# The current google_domain provider covers all explicit domains below; new configs can omit google_ai.
 # ==========================================
 
 DOMAIN-SUFFIX,generativelanguage.googleapis.com

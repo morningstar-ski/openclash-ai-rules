@@ -1,3 +1,5 @@
+# Compatibility rules only; route to the standard Google group.
+# The current google_domain provider covers all explicit domains below.
 payload:
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
