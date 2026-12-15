@@ -1,0 +1,12 @@
+payload:
+  # Free Check-in / Responses Relay Providers
+  - DOMAIN-SUFFIX,sharedchat.cc
+  - DOMAIN-SUFFIX,chatflowsai.com
+  - DOMAIN-SUFFIX,xingchiapi.com
+  - DOMAIN-SUFFIX,jarvisai.to
+
+  # Paid / Dedicated Relay Providers
+  - DOMAIN-SUFFIX,xiaoyaoapi.com
+
+  # Migrated Direct Custom Sites
+  - DOMAIN-SUFFIX,auroracodesoft.com

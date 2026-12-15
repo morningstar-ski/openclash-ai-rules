@@ -1,0 +1,19 @@
+# ==========================================
+# OpenClash AI Relay & Direct Sites Rule Set
+# Maintained for morningstar-ski/openclash-ai-rules
+# Routed via ai_direct -> 直连 / DIRECT
+# Scope: ONLY verified overseas-IP relay/direct sites that are NOT already covered
+#        by MetaCubeX cn_domain / cn_ip (excludes volces.com, aliyuncs.com, etc.)
+# ==========================================
+
+# --- Free Check-in / Responses Relay Providers ---
+DOMAIN-SUFFIX,sharedchat.cc
+DOMAIN-SUFFIX,chatflowsai.com
+DOMAIN-SUFFIX,xingchiapi.com
+DOMAIN-SUFFIX,jarvisai.to
+
+# --- Paid / Dedicated Relay Providers ---
+DOMAIN-SUFFIX,xiaoyaoapi.com
+
+# --- Migrated Direct Custom Sites ---
+DOMAIN-SUFFIX,auroracodesoft.com

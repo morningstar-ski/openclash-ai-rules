@@ -6,6 +6,7 @@ Service rules for OpenClash / Mihomo. Routing targets are chosen in the consumin
 
 - `ai.list` / `ai.yaml`: OpenAI, Anthropic, xAI, Perplexity, Copilot, other AI APIs, and shared authentication, verification and telemetry dependencies. Route to the AI group.
 - `apple_ai.list` / `apple_ai.yaml`: Apple Intelligence and Siri dependencies. Their routing policy is maintained separately.
+- `ai_direct.list` / `ai_direct.yaml`: Verified direct-accessible AI relay sites with overseas/Cloudflare IPs not covered by `cn_domain` / `cn_ip`. Route to `DIRECT` / `直连` before proxy/AI rules.
 - `google_ai.list` / `google_ai.yaml`: compatibility files for existing consumers. Google AI uses the standard Google group. A dedicated US residential exit is not required by this rule-set policy.
 
 The deployed MetaCubeX `google_domain` snapshot checked on 2026-12-10 covers all 49 explicit domains in `google_ai`; its four keyword rules are broader than those explicit domains. New configurations using that provider can omit `google_ai`. The compatibility files remain available so older consumers do not receive a missing-file error. Recheck coverage when changing upstream providers.
