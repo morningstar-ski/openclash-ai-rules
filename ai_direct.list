@@ -2,8 +2,9 @@
 # OpenClash AI Relay & Direct Sites Rule Set
 # Maintained for morningstar-ski/openclash-ai-rules
 # Routed via ai_direct -> 直连 / DIRECT
-# Scope: ONLY verified overseas-IP relay/direct sites that are NOT already covered
-#        by MetaCubeX cn_domain / cn_ip (excludes volces.com, aliyuncs.com, etc.)
+# Scope: ONLY verified direct-accessible sites NOT already covered by
+#        MetaCubeX cn_domain / cn_ip (excludes volces.com, aliyuncs.com,
+#        and shared anti-fraud/CAPTCHA domains owned by ai.list)
 # ==========================================
 
 # --- Free Check-in / Responses Relay Providers ---
@@ -14,6 +15,13 @@ DOMAIN-SUFFIX,jarvisai.to
 
 # --- Paid / Dedicated Relay Providers ---
 DOMAIN-SUFFIX,xiaoyaoapi.com
+
+# --- Oracle Cloud (OCI) First-Party Console & Services ---
+DOMAIN-SUFFIX,oracle.com
+DOMAIN-SUFFIX,oraclecloud.com
+DOMAIN-SUFFIX,oracleimg.com
+DOMAIN-SUFFIX,oraclecloud.net
+DOMAIN-SUFFIX,oraclefoundation.org
 
 # --- Migrated Direct Custom Sites ---
 DOMAIN-SUFFIX,auroracodesoft.com
