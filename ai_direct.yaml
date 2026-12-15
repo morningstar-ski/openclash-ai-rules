@@ -8,13 +8,6 @@ payload:
   # Paid / Dedicated Relay Providers
   - DOMAIN-SUFFIX,xiaoyaoapi.com
 
-  # Oracle Cloud (OCI) First-Party Console & Services
-  - DOMAIN-SUFFIX,oracle.com
-  - DOMAIN-SUFFIX,oraclecloud.com
-  - DOMAIN-SUFFIX,oracleimg.com
-  - DOMAIN-SUFFIX,oraclecloud.net
-  - DOMAIN-SUFFIX,oraclefoundation.org
-
   # Migrated Direct Custom Sites
   - DOMAIN-SUFFIX,auroracodesoft.com
   - DOMAIN-SUFFIX,qianwenaiapi.com

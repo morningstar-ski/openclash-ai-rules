@@ -167,3 +167,10 @@ DOMAIN-SUFFIX,logrocket.com
 DOMAIN-SUFFIX,logrocket.io
 DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,honeybadger.io
+
+# --- Oracle Cloud (OCI) Console & Identity (Residential IP Consistency) ---
+DOMAIN-SUFFIX,oracle.com
+DOMAIN-SUFFIX,oraclecloud.com
+DOMAIN-SUFFIX,oracleimg.com
+DOMAIN-SUFFIX,oraclecloud.net
+DOMAIN-SUFFIX,oraclefoundation.org
