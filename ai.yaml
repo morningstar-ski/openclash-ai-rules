@@ -63,15 +63,6 @@ payload:
   - IP-CIDR,153.61.208.0/20,no-resolve
   - IP-CIDR,153.61.224.0/22,no-resolve
 
-  # --- xAI / Grok ---
-  - DOMAIN-SUFFIX,x.ai
-  - DOMAIN-SUFFIX,grok.com
-  - DOMAIN-SUFFIX,grok.x.com
-  - DOMAIN,api.x.ai
-  - DOMAIN,accounts.x.ai
-  - DOMAIN,console.x.ai
-  - DOMAIN,docs.x.ai
-
   # --- Perplexity AI ---
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,pplx.ai

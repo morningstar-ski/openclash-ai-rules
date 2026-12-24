@@ -4,7 +4,8 @@ Service rules for OpenClash / Mihomo. Routing targets are chosen in the consumin
 
 ## Active rule sets
 
-- `ai.list` / `ai.yaml`: OpenAI, Anthropic, xAI, Perplexity, Copilot, other AI APIs, and shared authentication, verification and telemetry dependencies. Route to the AI group.
+- `ai.list` / `ai.yaml`: OpenAI, Anthropic, Perplexity, Copilot, other AI APIs, and shared authentication, verification and telemetry dependencies. Route to the AI group.
+- `grok.list` / `grok.yaml`: xAI / Grok, Grok Bot, Grok Build (Cursor) and their required hosts. Route to the dedicated Grok group before `ai`.
 - `apple_ai.list` / `apple_ai.yaml`: Apple Intelligence and Siri dependencies. Their routing policy is maintained separately.
 - `ai_direct.list` / `ai_direct.yaml`: Verified direct-accessible AI relay sites with overseas/Cloudflare IPs not covered by `cn_domain` / `cn_ip`. Route to `DIRECT` / `直连` before proxy/AI rules.
 - `google_ai.list` / `google_ai.yaml`: compatibility files for existing consumers. Google AI uses the standard Google group. A dedicated US residential exit is not required by this rule-set policy.
@@ -34,12 +35,21 @@ rules:
 
 Remove the old `RULE-SET,google_ai,...` entry and its provider declaration from the persistent consumer configuration. Move the existing YouTube/Google domain entries rather than duplicating them. The fragment above is an ordering example, not a complete router configuration. Group choices, provider declarations, subscription credentials and node definitions remain in the consuming configuration.
 
+## Grok routing migration
+
+xAI / Grok entries moved out of `ai.list` / `ai.yaml` into `grok.list` / `grok.yaml` on 2026-12-24, so Grok can use its own exit instead of the AI group. Put `RULE-SET,grok,...` before `RULE-SET,ai,...`; `grok.x.com` must match before the Twitter rule-set.
+
+`grok.list` covers the Grok Bot / Grok Build allowlist published by SpaceXSI: `*.cursor.sh`, `*.cursorvm.com` (including nested `*.*.cursorvm.com` hostnames), `*.cursor-cdn.com`, `*.cursorapi.com`, `cursor.com`, `*.spacexsi.com`, `*.grok.com`, `*.grokusercontent.com`, `*.grokipedia.com`, `*.x.ai`, `grokbot.com`, `grok.me`, and the S3 / Azure hosts used for app updates, skills sync and remote SSH. `storage.googleapis.com` (shared Google Cloud Storage, used only for `grok` binary install/update) and `*.mux.com` / `image.mux.com` (documentation videos only) are intentionally excluded.
+
 ## Scope notes
 
 NVIDIA entries target AI/API endpoints. General NVIDIA driver, device-update and gaming domains are excluded. Shared third-party verification and telemetry domains can also affect non-AI sites that use those services.
 
 ## References
 
+- [Grok Bot proxy domain patterns](https://docs.grok.com/grok-bot/proxies)
+- [Grok Build network configuration](https://docs.grok.com/build/agents-window/enterprise/network-configuration)
+- [Grok Build sign-in domains](https://docs.grok.com/x-subscription/sign-in-domains)
 - [Antigravity FAQ](https://antigravity.google/docs/faq/): supported account regions; using a non-US region does not imply unrestricted worldwide availability.
 - [Google published IP ranges](https://www.gstatic.com/ipranges/goog.json): includes `34.8.0.0/13`, which contains the removed `/16`.
 - [Anthropic IP addresses](https://platform.claude.com/docs/en/api/ip-addresses): does not list the removed `/16` as an inbound API range.
